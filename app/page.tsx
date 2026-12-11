@@ -305,7 +305,7 @@ export default function Home() {
           <div className="education">
             <strong>Rutgers University–New Brunswick</strong>
             <span>B.S. Computer Science · B.A. Psychology</span>
-            <span>Data Science minor · Expected May 2029</span>
+            <span>Cognitive Science minor · Expected May 2029</span>
           </div>
         </div>
         <div className="currently-board">
